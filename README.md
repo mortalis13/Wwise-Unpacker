@@ -12,6 +12,6 @@ Main project readme: https://github.com/Vextil/Wwise-Unpacker/blob/master/README
 - correctly set extensions for WEM and WAV files
 
 ## Usage
-- Put PCK/BNK files into **Game_Files**
-- Launch **unpack_wav.bat** or **unpack_mp3.bat** (double click or run from Command Line)
-- Check **dest_wav** or **dest_mp3** for the extracted audio files
+- put PCK/BNK files into **Game_Files**
+- launch **unpack_wav.bat** or **unpack_mp3.bat** (double click or run from Command Line)
+- check **dest_wav** or **dest_mp3** for the extracted audio files
